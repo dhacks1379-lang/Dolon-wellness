@@ -2,48 +2,131 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Dolon Wellness | Health Information Platform</title>
+<title>Dolon Wellness | Health & Wellness Knowledge</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
 <style>
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f9fdfb;
-  color: #333;
+body{
+  margin:0;
+  font-family:'Inter', sans-serif;
+  background:#faf7f2;
+  color:#333;
 }
-header {
-  background: #2e8b57;
-  color: white;
-  padding: 20px;
-  text-align: center;
+
+header{
+  padding:60px 20px;
+  background:#f3eee7;
 }
-section {
-  padding: 40px 20px;
-  max-width: 1100px;
-  margin: auto;
+
+.hero{
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
 }
-h2 {
-  color: #2e8b57;
+
+.hero-text{
+  max-width:520px;
 }
-.card {
-  background: white;
-  padding: 20px;
-  margin: 15px 0;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+
+.hero-text h1{
+  font-family:'Playfair Display', serif;
+  font-size:46px;
+  color:#2e6b4f;
+  margin-bottom:15px;
 }
-footer {
-  background: #eaf6f0;
-  padding: 20px;
-  text-align: center;
-  font-size: 14px;
+
+.hero-text p{
+  font-size:18px;
+  line-height:1.6;
+  color:#555;
 }
-button {
-  background: #2e8b57;
-  color: white;
-  padding: 10px 20px;
-  border: none;
-  border-radius: 5px;
+
+.hero-btn{
+  display:inline-block;
+  margin-top:25px;
+  padding:14px 32px;
+  background:#2e8b57;
+  color:#fff;
+  text-decoration:none;
+  border-radius:30px;
+  font-weight:600;
+}
+
+.hero-image img{
+  max-width:420px;
+  border-radius:20px;
+  margin-top:30px;
+}
+
+.section{
+  padding:70px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.section h2{
+  font-family:'Playfair Display', serif;
+  font-size:34px;
+  color:#2e6b4f;
+  margin-bottom:20px;
+}
+
+.section p{
+  font-size:17px;
+  color:#555;
+  line-height:1.7;
+}
+
+.features{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+  margin-top:40px;
+}
+
+.feature-card{
+  background:#fff;
+  padding:30px;
+  border-radius:18px;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(0,0,0,0.05);
+}
+
+.feature-card h3{
+  color:#2e6b4f;
+  margin-bottom:10px;
+}
+
+.image-section{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:40px;
+}
+
+.image-section img{
+  max-width:450px;
+  border-radius:22px;
+}
+
+footer{
+  background:#e9f1ec;
+  padding:30px 20px;
+  text-align:center;
+  font-size:14px;
+  color:#555;
+}
+
+@media(max-width:768px){
+  .hero-text h1{font-size:36px;}
+  .hero-image img{max-width:100%;}
+  .image-section img{max-width:100%;}
 }
 </style>
 </head>
@@ -51,25 +134,71 @@ button {
 <body>
 
 <header>
-  <h1>Dolon Wellness</h1>
-  <p>Empowering Healthy Living Through Knowledge</p>
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Live. Heal. Thrive.</h1>
+      <p>
+        Dolon Wellness is a wellness education platform helping individuals
+        understand health-related products, mindful living, and balanced lifestyle choices.
+      </p>
+      <a href="#about" class="hero-btn">Explore Wellness</a>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3" alt="Wellness Yoga">
+    </div>
+  </div>
 </header>
 
-<section>
-  <h2>About Us</h2>
-  <p>Dolon Wellness is an educational platform sharing trusted wellness and health-related product information to help individuals make informed lifestyle choices.</p>
+<section class="section" id="about">
+  <h2>About Dolon Wellness</h2>
+  <p>
+    Dolon Wellness is dedicated to sharing reliable, easy-to-understand information
+    about wellness, nutrition, and health-related products. Our goal is to empower
+    individuals with knowledge so they can make informed and responsible lifestyle decisions.
+  </p>
 </section>
 
-<section>
+<section class="section">
   <h2>Wellness Focus</h2>
-  <div class="card">Natural & Herbal Wellness</div>
-  <div class="card">Immunity & Energy Support</div>
-  <div class="card">Skin, Hair & Digestive Health</div>
+
+  <div class="features">
+    <div class="feature-card">
+      <h3>Relax</h3>
+      <p>Reduce stress and bring balance through mindful wellness awareness.</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>Stretch</h3>
+      <p>Support flexibility, mobility, and body awareness naturally.</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>Meditate</h3>
+      <p>Encourage mental clarity and emotional well-being.</p>
+    </div>
+  </div>
 </section>
 
-<section>
+<section class="section image-section">
+  <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597" alt="Wellness Practice">
+  <div>
+    <h2>Our Philosophy</h2>
+    <p>
+      True wellness is not about quick solutions. It is about understanding your body,
+      making conscious choices, and staying consistent with healthy habits.
+      We believe education is the foundation of long-term wellness.
+    </p>
+  </div>
+</section>
+
+<section class="section">
   <h2>Disclaimer</h2>
-  <p>All content on this website is for educational purposes only and should not be considered medical advice.</p>
+  <p>
+    All information provided on Dolon Wellness is for educational purposes only and
+    should not be considered medical advice. Please consult a qualified healthcare
+    professional before using any health-related product.
+  </p>
 </section>
 
 <footer>
@@ -77,4 +206,4 @@ button {
 </footer>
 
 </body>
-  </html>
+</html>
